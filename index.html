@@ -1,6 +1,6 @@
-<title>Hensel Jahja Portfolio</title>
+<title>Hensel Jahja | Engineering Manager, Payments and Fraud</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Payment, identity and back-office systems for Bank Mandiri's merchant ecosystem, my companies Straventa and Alsytec, and contract clients.">
+<meta name="description" content="Engineering manager (hands-on) for payments and fraud at Yokke, a Bank Mandiri subsidiary: payment gateway, fraud detection and QRIS onboarding, plus my companies Straventa and Alsytec.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
@@ -226,12 +226,14 @@ dialog[open] { animation: pop var(--dur-3) var(--ease); }
 .strengths .card ul { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 8px; color: var(--ink-2); font-size: 15px; }
 .strengths .card li { display: grid; grid-template-columns: 16px minmax(0, 1fr); gap: 8px; align-items: start; }
 .strengths .card .ico { color: var(--signal); width: 16px; height: 16px; margin-top: 3px; }
-.strengths .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 28px; background: var(--navy); color: var(--on-navy); border-radius: var(--r-lg); }
+.strengths .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 28px; background: var(--navy); color: var(--on-navy); border-radius: var(--r-lg); }
 .strengths .stat { padding: 20px 24px; display: grid; gap: 4px; }
 .strengths .stat + .stat { border-left: 1px solid color-mix(in srgb, var(--on-navy) 20%, transparent); }
+.strengths .stat:nth-child(n+4) { border-top: 1px solid color-mix(in srgb, var(--on-navy) 20%, transparent); }
+.strengths .stat:nth-child(3n+1) { border-left: 0; }
 .strengths .stat b { font: 500 30px/1.1 var(--sans); font-variant-numeric: tabular-nums; }
 .strengths .stat span { color: var(--on-navy-mute); font-size: 14px; }
-@media (max-width: 880px) { .strengths .cards { grid-template-columns: minmax(0, 1fr); } .strengths .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } .strengths .stat:nth-child(3) { border-left: 0; } }
+@media (max-width: 880px) { .strengths .cards { grid-template-columns: minmax(0, 1fr); } .strengths .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } .strengths .stat:nth-child(3n+1) { border-left: 1px solid color-mix(in srgb, var(--on-navy) 20%, transparent); } .strengths .stat:nth-child(odd) { border-left: 0; } .strengths .stat:nth-child(n+3) { border-top: 1px solid color-mix(in srgb, var(--on-navy) 20%, transparent); } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
 </style>
 
@@ -270,7 +272,7 @@ dialog[open] { animation: pop var(--dur-3) var(--ease); }
   <header class="hero">
     <div class="wrap">
       <div>
-        <p class="label">Senior backend engineer · hands-on tech lead</p>
+        <p class="label">Engineering Manager (hands-on) · payments and fraud</p>
         <h1>Payment systems, from the merchant counter to the bank.</h1>
         <p class="lede">I lead payments and fraud engineering at Yokke (Mandiri Capital Group), the Bank Mandiri subsidiary that runs the group’s merchant acquiring. I also founded two companies: Straventa, a financial-infrastructure platform I build alone, and Alsytec (PT Alpha Sistem Teknologi), a QRIS cashier app for small shops. I take contract work on the side.</p>
         <div class="cta">
@@ -475,7 +477,7 @@ dialog[open] { animation: pop var(--dur-3) var(--ease); }
           <div class="copy">
             <p class="label">Group partners · production</p>
             <h3>Partner portal (YOB), the back office</h3>
-            <p>The partner portal handles for merchant and EDC terminal onboarding, with the EDC and transaction-history services behind it. Partners use it around the clock to follow their performance.</p>
+            <p>The partner portal handles merchant and EDC terminal onboarding, with the EDC and transaction-history services behind it. Partners use it around the clock to follow their performance.</p>
             <dl class="meta">
               <dt>Role</dt><dd>Full-stack engineer</dd>
               <dt>Years</dt><dd>May – Oct 2026</dd>
@@ -493,14 +495,14 @@ dialog[open] { animation: pop var(--dur-3) var(--ease); }
 
         <article class="case flip" id="p-ipg">
           <div class="copy">
-            <p class="label">PCI DSS · ISO 27001 · 22301 · 20000-1 · 9001 · 27701 · production</p>
+            <p class="label">PCI DSS · within Yokke's ISO-certified management systems · production</p>
             <h3>Internet payment gateway</h3>
             <p>A Bank Mandiri subsidiary's card payment gateway and its merchant portal. I took over the vendor-built gateway in 2024 and now run it in-house. Merchants on it include M-Pertamina and Online Pajak. I led the active-active data centre and disaster recovery (DC/DRC) program (Feb – Jul 2025) and the PCI DSS compliance work, moved CI/CD and images in-house and added hardware security module (HSM) key jobs.</p>
             <dl class="meta">
               <dt>Role</dt><dd>Took over, led DC/DRC and PCI DSS</dd>
               <dt>Years</dt><dd>2024 – now</dd>
               <dt>Result</dt><dd>99.99% availability · failover under 10 s, validated in DR drills · ~300,000 transactions a day</dd>
-              <dt>Stack</dt><dd>Spring Boot · Kubernetes · PostgreSQL HA · Redis Sentinel · GitLab · Harbor · HSM</dd>
+              <dt>Stack</dt><dd>Go microservices · Kubernetes · PostgreSQL HA · Redis Sentinel · GitLab · Harbor · HSM</dd>
             </dl>
             <div class="links"><a href="https://epg.yokke.co.id:8443/auth/signin" target="_blank" rel="noopener">Live merchant portal <svg class="ico" aria-hidden="true"><use href="#i-ext"/></svg></a></div>
           </div>
@@ -560,15 +562,17 @@ dialog[open] { animation: pop var(--dur-3) var(--ease); }
         <h2 id="strengths-h">I design payment systems that stay secure and stay up</h2>
         <p>I design the architecture for every system I lead, from the first diagram to the production runbook.</p>
       </div>
-      <div class="stats" aria-label="Payment gateway results">
+      <div class="stats" aria-label="Payment gateway and fraud results">
+        <div class="stat"><b>~300,000</b><span>Transactions a day, all payment methods</span></div>
+        <div class="stat"><b>8M+</b><span>Transactions a day screened for fraud</span></div>
         <div class="stat"><b>99.99%</b><span>Payment gateway uptime</span></div>
+        <div class="stat"><b>10</b><span>Engineers led</span></div>
         <div class="stat"><b>&lt; 10 s</b><span>Failover between data centres</span></div>
         <div class="stat"><b>2 sites</b><span>Active-active, both taking traffic</span></div>
-        <div class="stat"><b>~300,000</b><span>Transactions a day, all payment methods</span></div>
       </div>
       <div class="cards">
         <div class="card"><p class="label">Solutions architecture</p><h3>I design what I lead</h3><ul><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Took over a vendor-built card gateway and redesigned it for two data centres</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Payops: 15 modules that run hosted or on the customer’s own servers</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>One OpenID Connect sign-in across Straventa products</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Bank links built to SNAP, Bank Indonesia’s open API standard</span></li></ul></div>
-        <div class="card"><p class="label">Security and compliance</p><h3>Built to pass audits</h3><ul><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Led the PCI DSS compliance work on the payment gateway</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Payment gateway certified to ISO 27001, ISO 22301, ISO 20000-1, ISO 9001 and ISO 27701</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Card keys handled on a hardware security module (HSM)</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Closed the 2026 penetration-test findings on Livin’ Usaha QRIS</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Risk-based two-factor sign-in and a second approver on money changes</span></li></ul></div>
+        <div class="card"><p class="label">Security and compliance</p><h3>Built to pass audits</h3><ul><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Led the PCI DSS compliance work on the payment gateway</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Payment gateway operates within Yokke's ISO 27001, 22301, 20000-1, 9001 and 27701 certified management systems</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Card keys handled on a hardware security module (HSM)</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Closed the 2026 penetration-test findings on Livin’ Usaha QRIS</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Risk-based two-factor sign-in and a second approver on money changes</span></li></ul></div>
         <div class="card"><p class="label">Scalability and resilience</p><h3>No single point of failure</h3><ul><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Active-active data centre and disaster recovery centre, Feb – Jul 2025</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>PostgreSQL HA and Redis Sentinel fail over on their own</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Kubernetes in both sites, released through in-house GitLab CI and Harbor</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Fraud detection cut from 12 hours to under 30 minutes</span></li></ul></div>
       </div>
     </div>
