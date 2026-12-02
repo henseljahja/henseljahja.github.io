@@ -320,7 +320,7 @@ dialog[open] { animation: pop var(--dur-3) var(--ease); }
         <div class="card"><p class="label">01</p><h3>Payment gateways and acquiring</h3><p>Took over a Bank Mandiri subsidiary’s internet payment gateway (merchants include M-Pertamina and Online Pajak) and led and built QRIS merchant onboarding for Bank Mandiri’s Livin’ Usaha alone, full stack.</p></div>
         <div class="card"><p class="label">02</p><h3>Security and compliance</h3><p>Led the PCI DSS card-data security programme, closed the 2026 penetration-test findings and added hardware security module key jobs.</p></div>
         <div class="card"><p class="label">03</p><h3>Fraud and risk</h3><p>Built the in-house fraud detection system alone: 62 rules across card and QRIS, cutting detection time from 12 hours to under 30 minutes.</p></div>
-        <div class="card"><p class="label">04</p><h3>Settlement and reconciliation</h3><p>Hourly settlement files for Livin’ Cashier Loyalty, and Cashup Reconcile, which matches acquirer settlement files against the ledger.</p></div>
+        <div class="card"><p class="label">04</p><h3>Settlement and reconciliation</h3><p>Hourly settlement files for Livin’ Cashier Loyalty, and a reconciliation portal for a payment company that matches acquirer settlement files against the ledger.</p></div>
         <div class="card"><p class="label">05</p><h3>Reliability and infrastructure</h3><p>Led the active-active data centre and disaster recovery programme in 2025, and run Kubernetes on a GitOps platform.</p></div>
         <div class="card"><p class="label">06</p><h3>Building products and teams</h3><p>Lead a team of 10 at a Bank Mandiri subsidiary and founded two companies, so I can weigh engineering choices against cost, risk and time to market.</p></div>
       </div>
@@ -365,7 +365,7 @@ dialog[open] { animation: pop var(--dur-3) var(--ease); }
               <tr data-a="straventa"><td class="proj"><a href="#p-ocr">Document OCR</a></td><td>Straventa</td><td>Founder, solo</td><td class="yr">2026 – now</td><td><span class="tag">straventa.com/ocr</span></td></tr>
               <tr data-a="straventa"><td class="proj"><a href="#p-gitops">GitOps platform</a></td><td>Straventa</td><td>Founder, solo</td><td class="yr">2026 – now</td><td><span class="tag">Internal</span></td></tr>
               <tr data-a="straventa"><td class="proj"><a href="#p-505pay">505pay payments stack</a></td><td>505pay, via Straventa</td><td>Built it</td><td class="yr">2026</td><td><span class="tag">505pay.link</span></td></tr>
-              <tr data-a="straventa"><td class="proj"><a href="#p-cashup">Cashup Reconcile</a></td><td>Cashlez, via Straventa</td><td>Built it</td><td class="yr">2026</td><td><span class="tag">Internal</span></td></tr>
+              <tr data-a="straventa"><td class="proj"><a href="#p-recon">Payment reconciliation portal</a></td><td>Payment company (client)</td><td>Built it</td><td class="yr">2026</td><td><span class="tag">Internal</span></td></tr>
               <tr data-a="straventa"><td class="proj"><a href="#p-nafisa">Nafisa voice agent</a></td><td>Client, via Straventa</td><td>Built it</td><td class="yr">2026</td><td><span class="tag">Internal</span></td></tr>
               <tr data-a="straventa"><td class="proj"><a href="#p-sites">Marketing sites</a></td><td>Straventa</td><td>Founder, solo</td><td class="yr">2026 – now</td><td><span class="tag">straventa.com</span></td></tr>
               <tr data-a="alsytec"><td class="proj"><a href="#p-alsytec">Alsytec QRIS cashier app</a></td><td>PT Alpha Sistem Teknologi</td><td>Founder</td><td class="yr">2024 – now</td><td><span class="tag">alsytec.com</span></td></tr>
@@ -584,7 +584,7 @@ dialog[open] { animation: pop var(--dur-3) var(--ease); }
       <div class="head">
         <div class="org"><svg width="28" height="28" aria-hidden="true" style="color:var(--ink)"><use href="#mark"/></svg><p class="label">Founder · solo · 2026 – now</p></div>
         <h2 id="str-h">Straventa</h2>
-        <p>My own company, built and run by me alone. Straventa makes financial infrastructure for Indonesian payment companies: the Payops platform as the flagship, plus back-office, identity, document and construction products. I also deliver client systems through it: 505pay, Cashlez and Nafisa. So far: 51 tagged Payops releases and 15 Payops modules, 7 available today.</p>
+        <p>My own company, built and run by me alone. Straventa makes financial infrastructure for Indonesian payment companies: the Payops platform as the flagship, plus back-office, identity, document and construction products. I also deliver client systems through it: 505pay, Nafisa and a payment company. So far: 51 tagged Payops releases and 15 Payops modules, 7 available today.</p>
       </div>
 
       <div class="cases">
@@ -713,21 +713,15 @@ dialog[open] { animation: pop var(--dur-3) var(--ease); }
           </div>
         </article>
 
-        <article class="case" id="p-cashup">
+        <article class="case" id="p-recon">
           <div class="copy">
-            <p class="label">Client delivery · Cashlez · 2026</p>
-            <h3>Cashup Reconcile</h3>
-            <p>Payment reconciliation for Cashlez, delivered through Straventa. It ingests acquirer settlement files, matches them against the ledger and surfaces the breaks for the finance team. Runs in staging, UAT and production on Helm and k3s.</p>
+            <p class="label">Client delivery · Indonesian payment company · 2026</p>
+            <h3>Payment reconciliation portal</h3>
+            <p>Reconciliation for a payment company's finance team. It ingests acquirer settlement files, matches them against the ledger and surfaces the breaks. Built through the first two sprints and deployed on Helm and k3s; the client then moved to a new core system.</p>
             <dl class="meta">
               <dt>Role</dt><dd>Built it</dd>
               <dt>Stack</dt><dd>Vite, React · API · Helm, k3s</dd>
             </dl>
-          </div>
-          <div class="visual">
-            <figure class="frame">
-              <div class="bar"><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg><span>Cashup Reconcile · internal</span></div>
-              <button class="shot" type="button" data-full="shots/cashup-login.webp" data-cap="Cashup Reconcile · sign-in"><img src="shots/cashup-login.webp" alt="Cashup Reconcile sign-in" width="1200" height="766" loading="lazy"></button>
-            </figure>
           </div>
         </article>
 
