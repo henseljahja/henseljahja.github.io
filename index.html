@@ -646,6 +646,12 @@ dialog[open] { animation: pop var(--dur-3) var(--ease); }
           <p>Payment API between Alfamart's point-of-sale registers and EDC card terminals, built to SNAP, Bank Indonesia’s open-API standard. Duplicate-safe under concurrent retries: a database unique constraint on the order ID prevents double charges, and a Redis lock guards concurrent cancels. Stress-tested at 1,000 TPS with JMeter.</p>
           <p class="stack">Java 21 · Spring Boot 3.4 · Oracle · Redis · RabbitMQ</p>
         </article>
+        <article id="p-migration">
+          <p class="label">2026 · production</p>
+          <h4>Java 8 to 17 and Spring Boot 2 to 3 migration</h4>
+          <p>Moved the live backend of Bank Mandiri's Livin' Usaha QRIS portal from Java 8 and Spring Boot 2 to Java 17 and Spring Boot 3, including the javax-to-jakarta change and Hibernate 6.</p>
+          <p class="stack">Java 17 · Spring Boot 3 · Hibernate 6 · Oracle</p>
+        </article>
         <article id="p-kotlin">
           <p class="label">2021 – now</p>
           <h4>Kotlin and Java-to-Kotlin migration</h4>
