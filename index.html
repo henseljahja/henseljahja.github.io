@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://henseljahja.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Hensel Jahja | Engineering Manager, Payments and Fraud">
-<meta property="og:description" content="Hands-on engineering manager: fraud detection screening about 8M transactions a day, and a PCI DSS payment gateway at about 300k a day.">
+<meta property="og:description" content="Hands-on engineering manager: fraud detection screening about 8M transactions a day, a PCI DSS payment gateway at about 300k a day, and a QRIS portal serving 200,000+ merchants.">
 <meta property="og:url" content="https://henseljahja.github.io/">
 <meta name="theme-color" content="#FBFCFD" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#131319" media="(prefers-color-scheme: dark)">
@@ -404,6 +404,11 @@ dialog[open] { animation: pop var(--dur-3) var(--ease); }
           <p class="fig-cap">transactions a day</p>
           <p class="sub"><b>99.99%</b> availability, failover under 10 s</p>
         </div>
+        <div class="sysrow">
+          <a class="sysname" href="#p-qris">QRIS onboarding, Bank Mandiri <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+          <p class="fig">200k+</p>
+          <p class="fig-cap">merchants on the portal</p>
+        </div>
       </aside>
     </div>
   </section>
@@ -425,11 +430,11 @@ dialog[open] { animation: pop var(--dur-3) var(--ease); }
         <h2 id="bring-h">Six areas where I can lead, not just build</h2>
       </div>
       <div class="bring-list">
-        <div class="item"><h3>Payment gateways and acquiring</h3><p>Took over a Bank Mandiri subsidiary’s internet payment gateway (merchants include M-Pertamina and Online Pajak) and led and built QRIS merchant onboarding for Bank Mandiri’s Livin’ Usaha alone, full stack.</p></div>
+        <div class="item"><h3>Payment gateways and acquiring</h3><p>Took over a Bank Mandiri subsidiary’s internet payment gateway (merchants include M-Pertamina and Online Pajak) and built Bank Mandiri’s QRIS onboarding portal alone, full stack. It serves 200,000+ merchants.</p></div>
         <div class="item"><h3>Security and compliance</h3><p>Led the PCI DSS card-data security programme, closed the 2026 penetration-test findings and added hardware security module key jobs.</p></div>
         <div class="item"><h3>Fraud and risk</h3><p>Built the in-house fraud detection system alone: 62 rules across card and QRIS, cutting detection time from 12 hours to under 30 minutes.</p></div>
         <div class="item"><h3>Settlement and reconciliation</h3><p>Hourly settlement files for Livin’ Cashier Loyalty, and a reconciliation portal for a payment company that matches acquirer settlement files against the ledger.</p></div>
-        <div class="item"><h3>Reliability and infrastructure</h3><p>Led the active-active data centre and disaster recovery programme in 2025, and run Kubernetes on a GitOps platform.</p></div>
+        <div class="item"><h3>Reliability and infrastructure</h3><p>Led the active-passive, two-site data centre and disaster recovery programme in 2025, and run Kubernetes on a GitOps platform.</p></div>
         <div class="item"><h3>Building products and teams</h3><p>Lead a team of 10 at a Bank Mandiri subsidiary and founded two companies, so I can weigh engineering choices against cost, risk and time to market.</p></div>
       </div>
     </div>
@@ -506,11 +511,12 @@ dialog[open] { animation: pop var(--dur-3) var(--ease); }
           <div class="copy">
             <p class="label">Bank Mandiri · production</p>
             <h3>Livin' Usaha QRIS onboarding</h3>
-            <p>The QRIS merchant portal and onboarding pipeline behind Bank Mandiri's Livin' Usaha. I led the development and built it alone, full stack, including risk-based two-factor sign-in with trusted devices, and closed the findings from the 2026 penetration test.</p>
+            <p>The QRIS merchant portal and onboarding pipeline behind Bank Mandiri's Livin' Usaha, serving 200,000+ merchants. I led the development and built it alone, full stack, including risk-based two-factor sign-in with trusted devices, and closed the findings from the 2026 penetration test.</p>
             <dl class="meta">
               <dt>Role</dt><dd>Lead developer, full stack, solo</dd>
               <dt>Years</dt><dd>Mar 2026 – now</dd>
-              <dt>Stack</dt><dd>React, Webpack 5 · Spring Boot 3.4, JDK 21, Oracle, Redis, RabbitMQ · Alibaba Cloud ACK</dd>
+              <dt>Scale</dt><dd>200,000+ merchants</dd>
+              <dt>Stack</dt><dd>React, Vite · Spring Boot 3.4, JDK 21, Oracle · Alibaba Cloud ACK</dd>
             </dl>
             <div class="links"><a href="https://qris.bankmandiri.co.id" target="_blank" rel="noopener">qris.bankmandiri.co.id <svg class="ico" aria-hidden="true"><use href="#i-ext"/></svg></a></div>
           </div>
@@ -605,7 +611,7 @@ dialog[open] { animation: pop var(--dur-3) var(--ease); }
           <div class="copy">
             <p class="label">PCI DSS · within Yokke's ISO-certified management systems · production</p>
             <h3>Internet payment gateway</h3>
-            <p>A Bank Mandiri subsidiary's card payment gateway and its merchant portal. I took over the vendor-built gateway in 2024 and now run it in-house. Merchants on it include M-Pertamina and Online Pajak. I led the active-active data centre and disaster recovery (DC/DRC) program (Feb – Jul 2025) and the PCI DSS compliance work, moved CI/CD and images in-house and added hardware security module (HSM) key jobs.</p>
+            <p>A Bank Mandiri subsidiary's card payment gateway and its merchant portal. I took over the vendor-built gateway in 2024 and now run it in-house. Merchants on it include M-Pertamina and Online Pajak. I led the active-passive data centre and disaster recovery (DC/DRC) program (Feb – Jul 2025) and the PCI DSS compliance work, moved CI/CD and images in-house and added hardware security module (HSM) key jobs.</p>
             <dl class="meta">
               <dt>Role</dt><dd>Took over, led DC/DRC and PCI DSS</dd>
               <dt>Years</dt><dd>2024 – now</dd>
@@ -635,9 +641,9 @@ dialog[open] { animation: pop var(--dur-3) var(--ease); }
           <p class="stack">Java · Spring Boot · Kafka · Redis</p>
         </article>
         <article id="p-ecr">
-          <p class="label">2025 – now · v1.0.18</p>
+          <p class="label">2025 – now · v1.0.24</p>
           <h4>Electronic cash register (ECR) host-to-host for Alfamart</h4>
-          <p>Payment API between Alfamart's point-of-sale registers and EDC card terminals, built to SNAP, Bank Indonesia’s open-API standard. Duplicate-safe under concurrent retries: a Redis lock plus an Oracle unique key on X-EXTERNAL-ID. Load-tested at 1,000 TPS.</p>
+          <p>Payment API between Alfamart's point-of-sale registers and EDC card terminals, built to SNAP, Bank Indonesia’s open-API standard. Duplicate-safe under concurrent retries: a database unique constraint on the order ID prevents double charges, and a Redis lock guards concurrent cancels. Stress-tested at 1,000 TPS with JMeter.</p>
           <p class="stack">Java 21 · Spring Boot 3.4 · Oracle · Redis · RabbitMQ</p>
         </article>
         <article id="p-kotlin">
@@ -670,18 +676,18 @@ dialog[open] { animation: pop var(--dur-3) var(--ease); }
         <h2 id="strengths-h">I design payment systems that stay secure and stay up</h2>
         <p>I design the architecture for every system I lead, from the first diagram to the production runbook.</p>
       </div>
-      <div class="stats" aria-label="Payment gateway and fraud results">
+      <div class="stats" aria-label="Payment gateway, fraud and QRIS onboarding results">
         <div class="stat"><b>~300,000</b><span>Transactions a day, all payment methods</span></div>
         <div class="stat"><b>8M+</b><span>Transactions a day screened for fraud</span></div>
         <div class="stat"><b>99.99%</b><span>Payment gateway uptime</span></div>
         <div class="stat"><b>10</b><span>Engineers led</span></div>
         <div class="stat"><b>&lt; 10 s</b><span>Failover between data centres</span></div>
-        <div class="stat"><b>2 sites</b><span>Active-active, both taking traffic</span></div>
+        <div class="stat"><b>200,000+</b><span>Merchants on the QRIS onboarding portal</span></div>
       </div>
       <div class="cards">
         <div class="card"><p class="label">Solutions architecture</p><h3>I design what I lead</h3><ul><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Took over a vendor-built card gateway and redesigned it for two data centres</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Payops: 15 modules that run hosted or on the customer’s own servers</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>One OpenID Connect sign-in across Straventa products</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Bank links built to SNAP, Bank Indonesia’s open API standard</span></li></ul></div>
         <div class="card"><p class="label">Security and compliance</p><h3>Built to pass audits</h3><ul><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Led the PCI DSS compliance work on the payment gateway</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Payment gateway operates within Yokke's ISO 27001, 22301, 20000-1, 9001 and 27701 certified management systems</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Card keys handled on a hardware security module (HSM)</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Closed the 2026 penetration-test findings on Livin’ Usaha QRIS</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Risk-based two-factor sign-in and a second approver on money changes</span></li></ul></div>
-        <div class="card"><p class="label">Scalability and resilience</p><h3>No single point of failure</h3><ul><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Active-active data centre and disaster recovery centre, Feb – Jul 2025</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>PostgreSQL HA and Redis Sentinel fail over on their own</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Kubernetes in both sites, released through in-house GitLab CI and Harbor</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Fraud detection cut from 12 hours to under 30 minutes</span></li></ul></div>
+        <div class="card"><p class="label">Scalability and resilience</p><h3>No single point of failure</h3><ul><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Active-passive data centre and disaster recovery centre, Feb – Jul 2025</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>PostgreSQL HA and Redis Sentinel fail over on their own</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Kubernetes in both sites, released through in-house GitLab CI and Harbor</span></li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Fraud detection cut from 12 hours to under 30 minutes</span></li></ul></div>
       </div>
     </div>
   </section>
